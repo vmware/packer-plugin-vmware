@@ -1,6 +1,6 @@
 module github.com/vmware/packer-plugin-vmware
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/google/go-cmp v0.7.0
@@ -8,7 +8,7 @@ require (
 	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/hashicorp/packer-plugin-sdk v0.6.14
 	github.com/stretchr/testify v1.12.1
-	github.com/tenthirtyam/go-vnc v1.0.2
+	github.com/tenthirtyam/go-vnc v1.0.3
 	github.com/zclconf/go-cty v1.20.1
 	golang.org/x/net v0.65.0
 	golang.org/x/sys v0.51.0
